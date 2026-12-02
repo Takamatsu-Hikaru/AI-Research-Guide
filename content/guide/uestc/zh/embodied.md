@@ -24,6 +24,8 @@ VLA 可以从示范中训练，也可以结合奖励反馈改进策略。模型�
 
 ## 课程、论文与团队
 
+选定任务或机器人本体后，可通过 [BotsTest](https://botstest.com/) 查找相关的具身智能模型、数据集和评测基准，也可沿机器人规格旁的来源链接查阅原始资料。
+
 [Lumina 具身智能指南](https://github.com/TianxingChen/Embodied-AI-Guide)整理具身方向的任务、方法与资料；细分主题包括 [RL-VLA](https://github.com/Denghaoyuan123/Awesome-RL-VLA)、[人形机器人学习](https://github.com/YanjieZe/awesome-humanoid-robot-learning)和[高效 VLA](https://github.com/guanweifan/awesome-efficient-vla)。
 
 更多[课程与项目](catalog-directions.md#topic-19)、[细分论文索引](catalog-directions.md#topic-20)与[课题组](labs.md)各有整理。数据与 Scaling 的讨论见[相关研究笔记](blogs.md#zou)，实验比较与结果分析见[科研问答](research.md#q44)。

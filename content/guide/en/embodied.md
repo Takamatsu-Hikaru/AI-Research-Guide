@@ -24,6 +24,8 @@ Real robots, simulation, and reading offline data have different requirements. C
 
 ## Embodied learning paths and paper lists
 
+Once you have a task or robot platform in mind, use [BotsTest](https://botstest.com/) to find related embodied AI models, datasets, and benchmarks. Robot model profiles link to sources for specifications.
+
 [Lumina's Embodied AI Guide](https://github.com/TianxingChen/Embodied-AI-Guide) provides a wider map. Once you have a question, consult paper lists on [RL-VLA](https://github.com/Denghaoyuan123/Awesome-RL-VLA), [humanoid robot learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning), or [efficient VLA](https://github.com/guanweifan/awesome-efficient-vla).
 
 After a successful demo, ask where failures concentrate and how initial conditions were set. That leads back to [experiments and evaluation](research.md#q44).
